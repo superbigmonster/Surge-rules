@@ -26,5 +26,10 @@ payload:
  - IP-CIDR,121.29.51.124/32,no-resolve
  - IP-CIDR,121.29.51.84/32,no-resolve
  - IP-CIDR,121.29.51.246/32,no-resolve
+ - IP-CIDR,121.29.5.1/32,no-resolve #hebei unicom clouds
+ - IP-CIDR,121.29.5.200/32,no-resolve
+ - IP-CIDR,121.29.5.231/32,no-resolve
+ - IP-CIDR,121.29.5.71/32,no-resolve
+ - IP-CIDR,121.29.5.214/32,no-resolve
 
  
