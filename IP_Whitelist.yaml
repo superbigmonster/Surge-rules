@@ -4,6 +4,8 @@ payload:
  - DOMAIN,ivvr.unisk.cn
  - DOMAIN,ivvr-uat.unisk.cn
  - DOMAIN,gitlab.unisk.cn
+ - DOMAIN,mc.unisk.cn
+ - DOMAIN,reg.unisk.cn
  - IP-CIDR,116.142.243.80/29,no-resolve
  - IP-CIDR,116.142.237.192/28,no-resolve
  - IP-CIDR,122.143.21.214/32,no-resolve
